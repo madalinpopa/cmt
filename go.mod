@@ -3,7 +3,7 @@ module github.com/madalinpopa/cmt
 go 1.27.4
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.9.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.15.0
 	github.com/microsoft/copilot-sdk/go/v2 v2.0.1
 	github.com/openai/openai-go/v3 v3.99.0
 	golang.org/x/term v0.48.0
