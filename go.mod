@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/anthropics/anthropic-sdk-go/v2 v2.9.0
-	github.com/microsoft/copilot-sdk/go/v2 v2.0.1
+	github.com/microsoft/copilot-sdk/go/v2 v2.0.4
 	github.com/openai/openai-go/v3 v3.99.0
 	golang.org/x/term v0.48.0
 	google.golang.org/genai v1.77.0
@@ -19,6 +19,7 @@ require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/coder/websocket v1.8.15 // indirect
 	github.com/ebitengine/purego v0.11.3 // indirect
+	github.com/go-json-experiment/json v1.27.2 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/golang/groupcache v0.0.0-20210331224755-41bb18bfe9da // indirect
